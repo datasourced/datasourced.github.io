@@ -34,12 +34,16 @@
       <li><b>YouTube:</b> the app uses YouTube API Services and asks for one Google permission: uploading videos
         (<code>youtube.upload</code>). It uses it only to upload datasourced videos, with their titles and descriptions, to the
         datasourced channel.</li>
+      <li><b>Facebook, Instagram and Threads:</b> the app uses Meta's official APIs to publish posts to the datasourced Page
+        and profiles, and reads only the names and IDs of those accounts and posts. While a post is being published, its video or
+        picture is held in a private storage bucket (Cloudflare R2) and is deleted afterwards.</li>
       <li><b>What is stored:</b> the access tokens for my own accounts and the IDs of published posts, on my own computer.
         They are kept until I disconnect the account.</li>
-      <li><b>Sharing:</b> data received from Google is not sold, not shared with anyone, not used for ads and not used
+      <li><b>Sharing:</b> data received from Google or Meta is not sold, not shared with anyone, not used for ads and not used
         to train AI models.</li>
       <li><b>Removing access:</b> access can be withdrawn at any time in the
-        <a href="https://myaccount.google.com/permissions">Google account settings</a>.</li>
+        <a href="https://myaccount.google.com/permissions">Google account settings</a> and in the Facebook, Instagram or Threads
+        settings under connected apps. To have data deleted, write to the address above.</li>
     </ul>
     <p>The app's use of information received from Google APIs follows the
       <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
