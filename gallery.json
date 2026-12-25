@@ -1,5 +1,25 @@
 [
  {
+  "video": "video/last-christmas.mp4",
+  "src": "video/last-christmas.webp",
+  "alt": "Last Christmas finally beats Mariah Carey on Spotify"
+ },
+ {
+  "video": "video/grinch-netflix.mp4",
+  "src": "video/grinch-netflix.webp",
+  "alt": "The Grinch stole Christmas on Netflix"
+ },
+ {
+  "video": "video/busiest-time-to-fly.mp4",
+  "src": "video/busiest-time-to-fly.webp",
+  "alt": "Is Christmas really the busiest time to fly?"
+ },
+ {
+  "video": "video/krampus-santa.mp4",
+  "src": "video/krampus-santa.webp",
+  "alt": "Santa vs Krampus: who do we look up more?"
+ },
+ {
   "video": "video/05_bar_race-stadium-reel.mp4",
   "src": "video/05_bar_race-stadium-reel.webp",
   "alt": "The world's most populous countries, 1952–2007"
