@@ -1,0 +1,22 @@
+[
+ {
+  "title": "Military expenditure (% of general government expenditure)",
+  "source": "worldbank",
+  "license": "CC-BY-4.0",
+  "attribution": "World Bank, World Development Indicators (CC BY 4.0)",
+  "source_url": "https://api.worldbank.org/v2/country/all/indicator/MS.MIL.XPND.ZS?format=json&per_page=20000&date=1960:2030",
+  "rows": 17556,
+  "latest_period": "2025",
+  "trust": "A"
+ },
+ {
+  "title": "Life expectancy at birth, total (years)",
+  "source": "worldbank",
+  "license": "CC-BY-4.0",
+  "attribution": "World Bank, World Development Indicators (CC BY 4.0)",
+  "source_url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&per_page=20000&date=1960:2030",
+  "rows": 17556,
+  "latest_period": "2025",
+  "trust": "A"
+ }
+]

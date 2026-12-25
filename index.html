@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>datasourced: every number has a story</title>
+<meta name="description" content="Open data turned into short videos and pictures. Public sources, checked numbers.">
+<link rel="canonical" href="https://datasourced.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://datasourced.github.io/">
+<meta property="og:title" content="datasourced">
+<meta property="og:description" content="Open data turned into short videos and pictures. Public sources, checked numbers.">
+<meta property="og:image" content="https://datasourced.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0F17">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./">datasourced<span>.</span></a>
+    <nav aria-label="Sections"><a href="#follow">Follow</a><a href="#work">Examples</a><a href="#data">Datasets</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="kicker">Open data · under a minute</div>
+      <h1>Every number <em>has a story</em>.</h1>
+      <p class="lead">I'm Yurii, a data enthusiast. I turn open data into short videos and pictures you can
+        understand in under a minute. Every number comes from a public source, and every chart is checked against
+        the original data before it's posted.</p>
+      <div class="cta">
+        <a class="btn primary" href="#follow">Follow datasourced</a>
+        <a class="btn" href="#data">Browse the datasets</a>
+      </div>
+    </div>
+    <img src="img/02_bar_ranked-night.webp" alt="Bar chart: Oman gained 38 years of life expectancy between 1952 and 2007" width="540" height="960">
+  </div>
+
+  <section id="follow" aria-labelledby="follow-h">
+    <div class="kicker">Follow</div>
+    <h2 id="follow-h">Find us on</h2>
+    <div class="socials">
+      <a class="social" href="https://www.youtube.com/@DataSourced"><b>YouTube</b><small>@DataSourced</small></a>
+      <a class="social" href="https://www.instagram.com/datasourced/"><b>Instagram</b><small>@datasourced</small></a>
+      <a class="social" href="https://www.tiktok.com/@datasourced"><b>TikTok</b><small>@datasourced</small></a>
+      <a class="social" href="https://x.com/datasourced"><b>X</b><small>@datasourced</small></a>
+      <a class="social" href="https://www.threads.com/@datasourced"><b>Threads</b><small>@datasourced</small></a>
+      <a class="social" href="https://t.me/data_sourced"><b>Telegram</b><small>@data_sourced</small></a>
+      <a class="social" href="https://www.linkedin.com/company/data-sourced"><b>LinkedIn</b><small>data-sourced</small></a>
+      <a class="social" href="https://www.facebook.com/profile.php?id=61597775051279"><b>Facebook</b><small>Data Sourced</small></a>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-h">
+    <div class="kicker">Examples</div>
+    <h2 id="work-h">Recent charts and videos</h2>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+
+  <section id="data" aria-labelledby="data-h">
+    <div class="kicker">Open data</div>
+    <h2 id="data-h">Datasets behind the charts</h2>
+    <p class="lead">Open datasets used in the charts, with source and licence.</p>
+    <div class="table-scroll"><table aria-describedby="data-h">
+      <thead><tr><th>Dataset</th><th>Source</th><th>Licence</th><th class="num">Rows</th><th>Latest</th></tr></thead>
+      <tbody id="datasets"><tr><td colspan="5">Loading…</td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="kicker">Contact</div>
+    <h2 id="contact-h">Say hello</h2>
+    <p class="lead">Found a mistake, want to work together, or have a question data should answer next? Write to
+      <a href="mailto:datasourced.contact@gmail.com">datasourced.contact@gmail.com</a>.</p>
+  </section>
+</div>
+<footer><div class="wrap">© datasourced · Data sources are credited on each post · <a href="privacy.html">Privacy</a></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
